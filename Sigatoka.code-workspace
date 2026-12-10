@@ -1,14 +1,19 @@
 {
 	"folders": [
 		{
-			"name": "SIGATOK - Firmware C++17 (PlatformIO)",
+			"name": "🍌 Sigatoka - Firmware C++ (PlatformIO)",
 			"path": "."
+		},
+		{
+			"name": "📂 Kilby - Documentación Sigatoka",
+			"path": "C:/Users/danie/Documents/4. UTP_Academia/CONTENIDO 5TO SEMESTRE/KILBY - Semillero/SIGATOK Estación Agrometeorológica"
 		}
 	],
 	"settings": {
 		"files.associations": {
 			"*.h": "cpp",
-			"*.cpp": "cpp"
+			"*.cpp": "cpp",
+			"*.ino": "cpp"
 		},
 		"editor.formatOnSave": true,
 		"C_Cpp.default.cppStandard": "c++17",
